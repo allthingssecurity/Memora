@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=67", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neuro-context"
+version = "0.1.0"
+description = "Neuro-inspired context engineering: memory stores + causal KG + MCTS/LLM planner"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Memora" }]
+dependencies = [
+  "certifi>=2024.2.2",
+]
+
+[tool.setuptools]
+packages = ["neuro_context", "neuro_context.memory", "neuro_context.ckg", "neuro_context.mcts", "neuro_context.persistence", "neuro_context.clients", "neuro_context.examples"]
+
